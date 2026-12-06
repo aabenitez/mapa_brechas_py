@@ -164,6 +164,13 @@ Resultados:
   - **En ejecución (lote 3, Consorcio Rutas del Paraguay y Tecsul):** Paratodo – Cruce Douglas, desde la progresiva 5+100 (da 32,5 km; el último trecho hasta la PY05 falta en el INE y se empalmó a mano), y Campo Aceval – Cruce Infante Ávalos Sánchez, desde la progresiva 29+500 (da 61,4 km hasta la localidad Zona Ávalos Sánchez).
   - Para los empalmes a mano, `rutear.py` ahora acepta puntas aproximadas: las pega al vértice más cercano de la red.
 
+- **Guairá (dic-2026):** antes había dos tramos aprobados (Natalicio Talavera – Botrell – M. J. Troche y Mbuyapey – Borja). Fuentes: el mapa MOPC de obras en ejecución de Guairá (mar-2026), el listado MOPC de obras adjudicadas ago-2018 a jun-2020, la Cartera MOPC, La Nación, Agencia IP y ABC Color. Se agregaron ocho tramos intervenidos:
+  - **Ruta D013 (CAF / FONPLATA, LPI 44/2021):** Colonia Independencia – Santa Cecilia – Yroysa – Pireka – Desvío Kaguare'í (lotes 1 y 2, 30,68 km; da 36,4 km) y Desvío Kaguare'í – José A. Fassardi (lote 6, 10,97 km; da 14,0 km). El mapa MOPC de mar-2026 los muestra en ejecución, pero La Nación informó su inauguración en oct-2026 (42,6 km). Almacén 50 y el desvío Kaguare'í no figuran en el INE: los extremos se ubicaron con el mapa MOPC.
+  - **Ruta de la Caña: Itacurubí – Cerro Punta** (19,42 km, terminada en 2021; da 15,9 km desde el centro de Troche) y **Walter Insfrán – Cora Guazú – Caaguazú** (31,30 km con la calle Paraguarí, inaugurado en ago-2022; da 30,6 km).
+  - **Villarrica – Itapé:** la Ruta de la Fe (17,53 km; da 19,6 km) y la Ruta del Progreso (20,04 km; da 22,6 km). Los contratos de 2019 iban en 19 % y 7 % en jun-2020 y no se encontró nota de su habilitación; se marcan intervenidos porque el mapa MOPC de 2026 muestra asfaltados los dos caminos.
+  - **Iturbe – Maciel** (18,51 km, finalizado en 2020) e **Iturbe – Valle Pe – Tebicuarymi** (19,97 km, contrato de ene-2020; asfaltado en el mapa MOPC 2026).
+  - No se dibujan: las obras del mapa MOPC sobre rutas nacionales (PY08, PY10 Naville – Paso Yobái, PY18 Ñumí – San Juan Nepomuceno, franja de dominio de la D016), el empedrado Cerro Punta – Primavera, el lote 5 CAF / FONPLATA (Colonia Independencia – Río Tebicuarymi, Félix Pérez Cardozo – Potrero Benítez, Tebicuary Costa – Arroyo Mitay), sin noticias de su estado (el mapa MOPC muestra ripio o empedrado en Félix Pérez Cardozo), y Boquerón – Itapé – Coronel Martínez, que en el mapa MOPC solo aparece con trabajos de franja de dominio.
+
 ## Regenerar
 
 ```
