@@ -187,6 +187,12 @@ Resultados:
   - **En ejecución:** tramo III, Mariscal Estigarribia – Pozo Hondo, 219,5 km en 4 lotes con financiamiento de FONPLATA: lote 1 (53,52 km, CDD Construcciones, unos 30 % en ago-2026), lote 2 (59 km, Consorcio Chaqueño del Norte, 45,76 % en jun-2026), lote 3 (55 km, Consorcio del Pacífico, 40 % en ago-2026) y lote 4 (52 km hasta Pozo Hondo, Consorcio TCR). Los cortes entre lotes se ubicaron en proporción a sus km; dan 52,0, 56,6, 53,5 y 49,8 km.
   - No se dibujan: el puente Carmelo Peralta – Porto Murtinho (Itaipú) ni las obras de la PY09 entre Loma Plata y Mariscal Estigarribia (duplicación y rehabilitación de una ruta ya asfaltada).
 
+- **Concepción, segunda pasada (dic-2026):** se revisó el listado MOPC de obras adjudicadas entre agosto de 2018 y junio de 2020, que no se había usado en la primera pasada, junto con el mapa MOPC de obras en ejecución de Concepción (mar-2026) y la red vial INE 2022. Se agregaron 3 tramos de pavimentación sobre empedrado con fondos locales, todos intervenidos:
+  - Horqueta – Cap. Sosa – Río Ypané (Tacuatí), ruta D030: LPN 83/2018 lote 1, Constructora Heisecke, 39 km, finalizado. Se dibuja hasta Tacuatí: da 42,1 km.
+  - Curuzú de Hierro – Azotey (D030): LPN 83/2018 lote 13, Compañía de Construcciones Civiles, 37,48 km, finalizado. Trazado aproximado por los caminos del INE hasta Paso Tuyá y la PY08: da 31,5 km.
+  - Arroyito (Calle 18 Sur) – km 19,1 y ramales: LPN 80/2018, Consorcio Arroyito (Caldetec y Chaves), 21,50 km, 34,53 % en jun-2020. No se encontró nota de su habilitación, pero el INE 2022 y el mapa MOPC 2026 lo muestran asfaltado. Se dibujan los 12 km desde la PY05 hasta el Núcleo 3, donde termina el asfalto del INE: queda como dudoso.
+  - No se dibujan: el acceso a Concepción y su variante (6,25 km, obra de ruta nacional), los puentes de H° A° de caminos vecinales y la circunvalación de Bella Vista Norte (Amambay).
+
 ## Regenerar
 
 ```
